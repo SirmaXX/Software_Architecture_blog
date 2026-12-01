@@ -66,4 +66,6 @@ https://www.linkedin.com/in/yanlinlin82/
 - Kerim Fırat
 https://www.linkedin.com/in/kerim-firat-0a3b6338/
 
--
+
+- Ekin Yegül
+https://www.linkedin.com/in/eknygl/

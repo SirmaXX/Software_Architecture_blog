@@ -43,9 +43,10 @@ Geliştirme ortamı ekibin adaptasyon yeteneğine bağlıdır.Varsayılan olarak
 Büyük sayılar kanunu çoğu zaman işe yarar :) .</br>Ancak anlaşmazlık yada ihtiyaçlara bağlı tercih yapmak isterseniz şu şekilde sizlere kişisel tavsiyelerde bulunabilirim.
 
 #### Frontend framework ve kütüphane Seçimi
-1. Eğer statik sayfalara sahipseniz veya az sayfaya sahipseniz :Basit bir bootstrap veya herhangi bir css kütüphanesi ve jquery gibi birkaç  kütüphane sizin işinize gerek kalmayacaktır.Basit ajax requestleriyle veri alıp verebilirsiniz(monolith yapı kurgulayarak)
+1. Eğer statik sayfalara sahipseniz veya az sayfaya sahipseniz :Basit bir bootstrap veya herhangi bir css kütüphanesi ve jquery gibi birkaç  kütüphane sizin işinize çözecektir.Basit ajax requestleriyle veri alıp verebilirsiniz(monolith yapı kurgulayarak)
 
 2. Eğer componentleri ,ekranları yenilenen sürekli yenilenen ve fazla sayfa yapısına sahip çok katmanlı yada birçok servisin bir arada bulunduğu durumda tercihim :svelte framework olur.
+
 
 #### Backend framework ve kütüphane Seçimi 
 Bu tavsiyelerim tamamen kişiler deneyimlerimden ortaya çıkan bir listedir.
@@ -68,6 +69,9 @@ althoff
 5. https://kurumsaljava.com/2009/01/15/bizimalemcom-bir-sistemin-tasarlanis-hikayesi/  uçtan uca bir proje kesinlikle bu bloğu okumalısınız.
 
 6. https://bytebytego.com/guides/the-ultimate-software-architect-knowledge-map/
+7. https://www.linkedin.com/pulse/t%C3%BCrkiye-siber-dayan%C4%B1kl%C4%B1l%C4%B1kta-nerede-geride-kal%C4%B1r-ekin-yeg%C3%BCl-mmhaf/
+
+8. https://lnkd.in/p/dn76uJvW
 
 
 ### Yazılım geliştirme süreci antremanı
