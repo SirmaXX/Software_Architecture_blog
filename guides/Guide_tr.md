@@ -259,6 +259,9 @@ Eğer işletim sistemine sahip iot cihazınız varsa , ssh tarafındada kopukluk
 https://cockpit-project.org/
 
 
+## Hukuk Süreci
+https://medium.com/@dbsirmax/bili%C5%9Fimciler-i%CC%87%C3%A7in-hukuk-4fcfb33701f9
+
 # Kaynakça
     1. https://newsletter.pragmaticengineer.com/p/thriving-as-a-founding-engineer
     2. https://hypernestlabs.com/guides/hiring-founding-engineers-guide

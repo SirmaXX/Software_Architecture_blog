@@ -237,6 +237,9 @@ If you have an IoT device with an operating system and you experience disconnect
 https://cockpit-project.org/
 
 
+## Legal proceedings
+https://medium.com/@dbsirmax/bili%C5%9Fimciler-i%CC%87%C3%A7in-hukuk-4fcfb33701f9
+
 # References
     1. https://newsletter.pragmaticengineer.com/p/thriving-as-a-founding-engineer
     2. https://hypernestlabs.com/guides/hiring-founding-engineers-guide
